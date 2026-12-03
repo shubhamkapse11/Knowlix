@@ -11,7 +11,7 @@ Execution order:
 10. Test APIs using Postman.
 - use mongoDb compass and mongoDb Atlas 
 compass Gui - visualizaton tool
- 
+ MongoDB Atlas  - remote DB
 
 (create your .env and use your mongoDb URI )
 
