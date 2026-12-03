@@ -1,0 +1,24 @@
+We need a Node.js backend project with the following functionality:
+
+1. Authentication and authorization system for users (login and signup) with JSON Web Tokens (JWT) and bcrypt password encryption.
+
+2. Protecting routes for specific roles (Student, Admin) with middleware functions to check the JWT and user's role.
+
+3. Database connection with MongoDB using Mongoose.
+
+4. Express application using middleware functions (cookie-parser, express.json) to handle incoming requests.
+
+5. User model definition with Mongoose to set the fields for the User document in MongoDB.
+
+
+- The index.js file is the main file that creates the Express app, sets up middleware functions, connects to the database, and defines routes.
+
+- The ./config/database.js file exports a function that connects to the MongoDB database using the Mongoose library.
+
+- The ./routes/user.js file defines the routes for login, signup, and protected routes with middleware functions to check the JWT and user's role.
+
+The ./models/User.js file defines the User schema for the MongoDB database using the Mongoose Schema constructor.
+
+- The ./middleware/auth.js file exports middleware functions to check the JWT and user's role.
+
+- The ./controllers/Auth.js file exports functions to handle user login and signup requests.
