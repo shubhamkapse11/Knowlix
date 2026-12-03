@@ -18,6 +18,8 @@ const startServerDb = async () => {
   } )
 };
 
+ const userRoutes = require('./routes/UserRoutes');
+app.use('/api/v1', userRoutes);
 startServerDb();
 
 
