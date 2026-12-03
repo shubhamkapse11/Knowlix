@@ -1,6 +1,6 @@
 Execution order:
 1. Initialize project.
-2. Install packages.(ex- express, dotenv, bycrypt , nodemon , mongoose)
+2. Install packages.(ex- express, dotenv, bycrypt , nodemon , mongoose ,)
 3. Create folder structure.
 4. Configure package.json.
 5. Create server.js.
@@ -10,5 +10,8 @@ Execution order:
 9. Create Routes.
 10. Test APIs using Postman.
 - use mongoDb compass and mongoDb Atlas 
+compass Gui - visualizaton tool
+ 
 
 (create your .env and use your mongoDb URI )
+
