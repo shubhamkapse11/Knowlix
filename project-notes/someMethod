@@ -1,0 +1,20 @@
+These are frequently asked in practical interviews.
+Operator	 Purpose
+
+$set	     Set or update a field
+$unset	     Remove a field
+$inc	     Increment a numeric value
+$gt   	     Greater than
+$lt	         Less than
+$gte	     Greater than or equal
+$lte	     Less than or equal
+$in	         Match any value in an array
+$and	     Logical AND
+$or	         Logical OR
+$push	     Add an item to an array
+$pull	     Remove matching array elements
+
+
+--cookies parser
+--3 way to fetch cookies (cookies , body , headers)
+--secure way (httpOnly , bearer token)
