@@ -17,8 +17,8 @@ const userSchema = new mongoose.Schema({
 
   role: {
     type: String,
-    enum: ["user", "admin", "visitor"], // Specify the allowed roles
-    // default: 'user'
+    enum: ["student", "admin", "visitor"], // Specify the allowed roles
+    default: 'student'
   },
 });
 

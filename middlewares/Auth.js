@@ -30,6 +30,27 @@ catch (error) {
   }
 } 
 
+const isStudent = (req, res, next) => {
+  
+  if (req.user && req.user.role === "student") {
+    next(); // User is a student, proceed to the next middleware or route handler
+  } else {
+    return res.status(403).json({
+      success: false,
+      message: "Access denied. Only students are allowed.",
+    });
+  }
+}
 
+const isAdmin = (req, res, next) => {
+  if (req.user && req.user.role === "admin") {
+    next(); // User is an admin, proceed to the next middleware or route handler
+  } else {
+    return res.status(403).json({
+      success: false,
+      message: "Access denied. Only admins are allowed.",
+    });
+  }
+}
 
-module.exports = { auth };
+module.exports = { auth, isStudent, isAdmin };
